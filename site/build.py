@@ -5,6 +5,7 @@ Standard library only, so it runs the same on a laptop and in CI:
 
     python3 site/build.py                      # relative links
     SITE_URL=https://example.org python3 site/build.py   # adds canonical + hreflang
+    BASE_PATH=/cloud-resume python3 site/build.py        # site served below a path
 """
 from __future__ import annotations
 
@@ -20,6 +21,7 @@ STATIC = ROOT / "site" / "static"
 DIST = ROOT / "dist"
 LANGS = ("en", "de")
 DEFAULT_LANG = "en"
+BASE = os.environ.get("BASE_PATH", "").rstrip("/")
 
 
 def e(value: object) -> str:
@@ -48,8 +50,8 @@ def head(c: dict, lang: str, site_url: str, page_path: str, robots: str = "") ->
             f'<link rel="alternate" hreflang="x-default" href="{e(site_url)}/{DEFAULT_LANG}/">'
         )
     lines += [
-        '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">',
-        '<link rel="stylesheet" href="/assets/style.css">',
+        f'<link rel="icon" href="{BASE}/assets/favicon.svg" type="image/svg+xml">',
+        f'<link rel="stylesheet" href="{BASE}/assets/style.css">',
         "</head>",
     ]
     return "\n".join(lines)
@@ -148,7 +150,7 @@ def render_page(c: dict, site_url: str) -> str:
 <p class="title">{e(c['title'])}</p>
 <p class="meta">{e(c['location'])}</p>
 </div>
-<a class="switch" href="/{other}/" hreflang="{other}" lang="{other}" title="{e(L['switch_title'])}">{e(L['switch'])}</a>
+<a class="switch" href="{BASE}/{other}/" hreflang="{other}" lang="{other}" title="{e(L['switch_title'])}">{e(L['switch'])}</a>
 </header>
 <main>
 {section(L['profile'], f"<p>{e(c['summary'])}</p>", 'profile')}
@@ -166,7 +168,7 @@ def render_page(c: dict, site_url: str) -> str:
 <p class="screen-only">{e(L['print'])}</p>
 <p class="screen-only" id="visits" hidden>{e(L['visits'])}: <span id="visit-count"></span></p>
 </footer>
-<script src="/assets/app.js" defer></script>
+<script src="{BASE}/assets/app.js" defer></script>
 </body>
 </html>
 """
@@ -181,7 +183,7 @@ def render_404(contents: dict[str, dict]) -> str:
         blocks.append(
             f'<section lang="{lang}">\n<h2>{e(L["not_found_title"])}</h2>\n'
             f'<p>{e(L["not_found_text"])} '
-            f'<a href="/{lang}/">{e(L["not_found_link"])}</a></p>\n</section>'
+            f'<a href="{BASE}/{lang}/">{e(L["not_found_link"])}</a></p>\n</section>'
         )
     body = (
         "<body>\n<header class=\"top\"><div><h1>404</h1></div></header>\n<main>\n"
@@ -193,16 +195,18 @@ def render_404(contents: dict[str, dict]) -> str:
 
 def render_root() -> str:
     # CloudFront redirects "/" by Accept-Language before S3 is asked. This file
-    # only matters for local previews and as a fallback.
+    # serves local previews and hosts without that redirect, where the script
+    # sends German browsers to /de/.
     return f"""<!doctype html>
 <html lang="{DEFAULT_LANG}">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="refresh" content="0; url=/{DEFAULT_LANG}/">
+<script>if (/^de\\b/i.test(navigator.language)) location.replace("{BASE}/de/");</script>
+<meta http-equiv="refresh" content="0; url={BASE}/{DEFAULT_LANG}/">
 <meta name="robots" content="noindex">
 <title>Jeel Swami</title>
 </head>
-<body><p><a href="/en/">English</a> · <a href="/de/">Deutsch</a></p></body>
+<body><p><a href="{BASE}/en/">English</a> · <a href="{BASE}/de/">Deutsch</a></p></body>
 </html>
 """
 

@@ -19,7 +19,7 @@
     "switch_title": "Read this page in English",
     "print": "Diese Seite lässt sich im Browser als PDF drucken.",
     "visits": "Besuche",
-    "built": "Statische Seite auf S3 hinter CloudFront. Eine Lambda-Funktion zählt die Besuche, ohne IP-Adressen zu speichern. Terraform beschreibt die Infrastruktur, GitHub Actions spielt sie aus.",
+    "built": "Statische Seite, von einem Python-Skript gebaut und über GitHub Pages ausgeliefert. Das Repository enthält außerdem Terraform für einen AWS-Aufbau (S3, CloudFront, ein Besuchszähler mit Lambda), der in der CI geprüft wird und nicht ausgespielt ist.",
     "source": "Quellcode",
     "not_found_title": "Seite nicht gefunden",
     "not_found_text": "Diese Adresse gibt es hier nicht.",
@@ -163,7 +163,7 @@
     },
     {
       "group": "Cloud",
-      "items": "AWS (S3, CloudFront, Lambda, DynamoDB), Terraform, GitHub Actions. Diese Seite ist das Beispiel dazu."
+      "items": "AWS (S3, CloudFront, Lambda, DynamoDB), Terraform, GitHub Actions. Das Repository dieser Seite enthält den Terraform-Code dazu, in der CI geprüft und nicht ausgespielt."
     }
   ],
   "talks": [

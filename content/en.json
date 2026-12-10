@@ -19,7 +19,7 @@
     "switch_title": "Diese Seite auf Deutsch lesen",
     "print": "You can print this page as a PDF from your browser.",
     "visits": "Visits",
-    "built": "Static site on S3 behind CloudFront. A Lambda function counts visits without storing IP addresses. Terraform defines the infrastructure and GitHub Actions deploys it.",
+    "built": "Static site built by a Python script and served by GitHub Pages. The repository also holds Terraform for an AWS setup (S3, CloudFront, a Lambda visit counter), which CI validates and which is not deployed.",
     "source": "Source code",
     "not_found_title": "Page not found",
     "not_found_text": "That address doesn't exist here.",
@@ -163,7 +163,7 @@
     },
     {
       "group": "Cloud",
-      "items": "AWS (S3, CloudFront, Lambda, DynamoDB), Terraform, GitHub Actions. This site is the worked example."
+      "items": "AWS (S3, CloudFront, Lambda, DynamoDB), Terraform, GitHub Actions. This site's repository holds the Terraform code, validated in CI and not deployed."
     }
   ],
   "talks": [

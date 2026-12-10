@@ -1,6 +1,8 @@
 # Cloud resume, English and German
 
-My resume as a static site on AWS. The pages live in a private S3 bucket, CloudFront serves them, and a Lambda function counts visits. Terraform defines every resource and GitHub Actions deploys on each push to `main`.
+My resume as a static site, built for AWS. The pages live in a private S3 bucket, CloudFront serves them, and a Lambda function counts visits. Terraform defines every resource and GitHub Actions deploys on each push to `main`.
+
+The AWS stack is not deployed. The live copy runs on GitHub Pages at https://jeelswami.github.io/cloud-resume/, because Pages costs nothing and AWS can't promise that. CI formats and validates the Terraform on every push, and the visit counter's unit tests run there too. See [Where it runs today](#where-it-runs-today).
 
 ```
 visitor ── CloudFront ──┬── /en/, /de/, /assets/   private S3 bucket (origin access control)
@@ -18,6 +20,12 @@ The visit counter is a Python Lambda function behind `/api/visits` on the same d
 
 GitHub Actions gets AWS credentials through OIDC. The repository stores no access keys, and the deploy role trusts only runs on the `main` branch of this repository.
 
+## Where it runs today
+
+`.github/workflows/pages.yml` builds the site with `BASE_PATH=/cloud-resume` and publishes `dist/` to GitHub Pages on each push to `main`. Pages has no edge function and no Lambda, so two things differ from the AWS design: the root page picks the language with one line of JavaScript, and the visit counter stays hidden because `/api/visits` doesn't exist.
+
+The AWS deploy workflow skips itself until the repository variables from the bootstrap stack exist. [First deployment](#first-deployment) describes how to switch it on.
+
 ## Layout
 
 | Path | Contents |
@@ -27,7 +35,7 @@ GitHub Actions gets AWS credentials through OIDC. The repository stores no acces
 | `lambda/` | Visit counter and its unit tests |
 | `infra/` | Main Terraform stack: S3, CloudFront, Lambda, DynamoDB |
 | `infra/bootstrap/` | One-time stack: state bucket and the GitHub deploy role |
-| `.github/workflows/` | `ci.yml` for pull requests, `deploy.yml` for `main` |
+| `.github/workflows/` | `ci.yml` for pull requests, `pages.yml` for GitHub Pages, `deploy.yml` for AWS |
 
 ## Work on it locally
 
