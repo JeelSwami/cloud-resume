@@ -1,0 +1,11 @@
+dist/
+__pycache__/
+*.pyc
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+backend.hcl
+infra/build/
+.DS_Store

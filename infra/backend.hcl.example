@@ -1,0 +1,5 @@
+# Copy to backend.hcl and run: terraform init -backend-config=backend.hcl
+# The bucket name is printed by the bootstrap stack (output state_bucket).
+bucket = "cloud-resume-tfstate-123456789012"
+key    = "cloud-resume/terraform.tfstate"
+region = "eu-central-1"

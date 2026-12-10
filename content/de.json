@@ -1,0 +1,179 @@
+{
+  "lang": "de",
+  "name": "Dr. Jeel Swami",
+  "title": "Physik (Dr.) | LLM-Evaluation, wissenschaftliches Rechnen auf HPC, empirisches maschinelles Lernen",
+  "location": "Duisburg, Deutschland",
+  "description": "Lebenslauf von Dr. Jeel Swami, Physik der kondensierten Materie: LLM-Evaluation, wissenschaftliches Rechnen auf HPC und empirisches maschinelles Lernen.",
+  "summary": "Promotion in der Physik der kondensierten Materie (2024), jetzt auf dem Weg in die empirische KI-Forschung. Acht Jahre rechnergestützte Forschung: große First-Principles-Simulationskampagnen auf SLURM-Clustern, Workflow-Automatisierung in Python mit lückenloser Provenienz, Überprüfung der Vorhersagen im Labor und überwachte Modelle zur Vorhersage von Materialeigenschaften. Von Juni bis November 2026 habe ich bei Mercor ein Team von 25 Wissenschaftlerinnen und Wissenschaftlern geleitet, das Physikmaterial auf Forschungsniveau für Training und Evaluation führender Sprachmodelle erstellt und geprüft hat, und ich habe untersucht, an welcher Stelle die Argumentation dieser Modelle bricht. Drei Publikationen in Erstautorschaft und ein eingeladener Konferenzvortrag.",
+  "labels": {
+    "profile": "Profil",
+    "experience": "Berufserfahrung",
+    "projects": "Projekte",
+    "publications": "Publikationen",
+    "education": "Ausbildung",
+    "skills": "Kenntnisse",
+    "talks": "Vorträge, Weiterbildung und Auszeichnungen",
+    "languages": "Sprachen",
+    "links": "Links",
+    "switch": "English",
+    "switch_title": "Read this page in English",
+    "print": "Diese Seite lässt sich im Browser als PDF drucken.",
+    "visits": "Besuche",
+    "built": "Statische Seite auf S3 hinter CloudFront. Eine Lambda-Funktion zählt die Besuche, ohne IP-Adressen zu speichern. Terraform beschreibt die Infrastruktur, GitHub Actions spielt sie aus.",
+    "source": "Quellcode",
+    "not_found_title": "Seite nicht gefunden",
+    "not_found_text": "Diese Adresse gibt es hier nicht.",
+    "not_found_link": "Zurück zum Lebenslauf"
+  },
+  "experience": [
+    {
+      "role": "Physics Scoping Expert und Pod Lead",
+      "org": "Mercor, San Francisco, USA (freiberuflich, remote)",
+      "period": "06/2026 – 11/2026",
+      "points": [
+        "Geprüft, ob führende große Sprachmodelle bei Physik- und Materialproblemen auf Forschungsniveau korrekt argumentieren. Bewertet habe ich jeden Schritt der Argumentation und das Endergebnis, dokumentiert in einem strukturierten Gutachten nach festen Kriterien.",
+        "Ein Team von 25 Wissenschaftlerinnen und Wissenschaftlern geleitet, das Forschungsmaterial für Training und Evaluation führender Modelle erstellt und prüft. Zwölf neue Fachleute eingearbeitet, bis sie selbstständig lieferten, durch zeilenweise Durchsicht ihrer ersten Beiträge.",
+        "Zwei Beförderungen in drei Monaten: zuerst Fachexpertise, dann Physics Scoping Expert, dann Pod Lead."
+      ]
+    },
+    {
+      "role": "Postdoc in der Forschung",
+      "org": "Universität Duisburg-Essen, Deutschland",
+      "period": "11/2024 – 05/2026",
+      "points": [
+        "Durchlaufzeiten großer Rechenkampagnen verkürzt, indem ich Eingabeerzeugung und Auswertung in Python und pymatgen automatisiert habe. Die datenintensiven Workflows liefen unter SLURM auf den Clustern AmplitUDE und MagnitUDE.",
+        "Drei First-Principles-Projekte zu oxidischen Katalysatoren und Grenzflächen durchgeführt (V-dotiertes LaCoO3, WO3-x-Magnéli-Phasen, verspanntes SrIrO3/SrTiO3) und zwischen den experimentellen und theoretischen Gruppen koordiniert.",
+        "Die Forschungsdaten der Gruppe nach FAIR-Prinzipien mit FAIRmat (NFDI) verwaltet: Metadaten aufbereitet und Datensätze auf einen NOMAD-Server hochgeladen."
+      ]
+    },
+    {
+      "role": "Promotionsforschung und Lehrassistenz",
+      "org": "Institute of Infrastructure, Technology, Research and Management (IITRAM), Ahmedabad, Indien",
+      "period": "08/2018 – 04/2024",
+      "points": [
+        "Drei begutachtete Publikationen in Erstautorschaft zur First-Principles-Modellierung korrelierter Perowskitoxide.",
+        "Die Vorhersagen im Labor überprüft: dieselben Materialien synthetisiert und mit XRD und Rietveld-Verfeinerung, REM, EDX, UV-Vis, FTIR und Impedanzspektroskopie charakterisiert.",
+        "Drei Jahre lang das physikalische Grundpraktikum und Übungen im Bachelorstudium betreut und Masterprojekte begleitet."
+      ]
+    },
+    {
+      "role": "Assistenzprofessur und Gastdozentur (befristet); Project Officer",
+      "org": "Indian Institute of Teachers Education; Silver Oak University; Vikram A. Sarabhai Community Science Centre, Indien",
+      "period": "02/2022 – 06/2023",
+      "points": [
+        "Vorbereitungskurse für Promovierende in Physik und Forschungsmethodik entworfen und gehalten. Ein fachübergreifendes Team geleitet, das Wissenschaftszentren für die Öffentlichkeit in ganz Gujarat aufgebaut hat."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "nrw-physics-bibliometrics",
+      "url": "https://github.com/JeelSwami/nrw-physics-bibliometrics",
+      "text": "Wertet 26.548 Physikartikel aus dreizehn Einrichtungen in Nordrhein-Westfalen aus, auf Basis von OpenAlex. Die Rangfolge nach Zitationen hängt an einer einzigen methodischen Entscheidung: ob Artikel sehr großer Kollaborationen mitgezählt werden."
+    },
+    {
+      "name": "battery-arbitrage-backtest",
+      "url": "https://github.com/JeelSwami/battery-arbitrage-backtest",
+      "text": "Was hätte ein Batteriespeicher mit 1 MW / 2 MWh am deutschen Day-Ahead-Markt verdient? Ein vom Vortag übernommener Fahrplan erreichte 2019 66 % des Optimums bei perfekter Voraussicht, 2025 waren es 84 %. Jedes Ergebnis lässt sich bis zu den Quellzeilen zurückverfolgen."
+    },
+    {
+      "name": "energiewende-decoded",
+      "url": "https://github.com/JeelSwami/energiewende-decoded",
+      "text": "Eine zweisprachige Studie zum deutschen Stromnetz, mit belegten Datensätzen und einer Analyse, die sich nachrechnen lässt."
+    },
+    {
+      "name": "nrw-funding-dashboard",
+      "url": "https://github.com/JeelSwami/nrw-funding-dashboard",
+      "text": "Verfolgt EU-Forschungsförderung bis zu den Einrichtungen in Nordrhein-Westfalen, auf Grundlage der offiziellen CORDIS-Datensätze."
+    },
+    {
+      "name": "Vorhersage von Bandlücken",
+      "url": "https://github.com/JeelSwami/Materials-Band-Gap-Prediction-ML",
+      "text": "Überwachte Pipeline auf einem synthetischen, physikalisch motivierten Datensatz mit 400 Verbindungen: Datensatzerzeugung, Feature Engineering, Vergleich zweier Modellfamilien und Fehleranalyse. Das einfachere Modell gewinnt, und die Auswertung erklärt, warum."
+    },
+    {
+      "name": "Screening-Toolkit für Altermagnete",
+      "url": "",
+      "text": "Python-Paket zum Screening altermagnetischer Kandidaten unter ABO3-Perowskiten: automatische Erzeugung von VASP-Eingaben, Symmetrie-Screening, Konstruktion der k-Pfade und gestufte Laufverzeichnisse, in denen jedes Ergebnis die Eingaben festhält, aus denen es entstanden ist. Privates Repository, Vorführung auf Anfrage."
+    }
+  ],
+  "publications": [
+    {
+      "text": "Swami, J., Dixit, A., Tiwari, B. (2024). Impact of Cr-O hybridization in ACrO3 (A = La, Y): a theoretical investigation. Modern Physics Letters B.",
+      "url": "https://doi.org/10.1142/S0217984923502287"
+    },
+    {
+      "text": "Swami, J., Dixit, A., Tiwari, B. (2023). Onset of antiferromagnetic insulator to ferromagnetic half-metal to antiferromagnetic metal transitions in La1-xCaxCrO3 and their microscopic origin. physica status solidi (b).",
+      "url": "https://doi.org/10.1002/pssb.202300065"
+    },
+    {
+      "text": "Swami, J., Dixit, A., Tiwari, B. (2019). Effect of magnetic ordering on phonon Raman spectra in magnetic systems. In Advances in Spectroscopy: Molecules to Materials (NCASMM 2018). Springer Singapore.",
+      "url": ""
+    }
+  ],
+  "education": [
+    {
+      "degree": "Promotion (PhD), Physik der kondensierten Materie und Materialphysik",
+      "org": "IITRAM, Ahmedabad, Indien",
+      "period": "2018 – 2024",
+      "text": "Note: Excellent (CPA 9,54/10). Institute Fellowship der indischen Regierung. Dissertation: elektronische und magnetische Eigenschaften Cr-basierter Perowskite."
+    },
+    {
+      "degree": "MSc Physik",
+      "org": "Gujarat University, Indien",
+      "period": "2016 – 2018",
+      "text": "First Class."
+    },
+    {
+      "degree": "BSc Physik",
+      "org": "Gujarat University, Indien",
+      "period": "2013 – 2016",
+      "text": "First Class with Distinction."
+    }
+  ],
+  "skills": [
+    {
+      "group": "Programmierung",
+      "items": "Python (fließend, täglich seit 2018) mit NumPy, PyTorch, pymatgen, spglib; Julia; C; Bash. Git, GitHub, Linux, Python-Paketierung."
+    },
+    {
+      "group": "Maschinelles Lernen",
+      "items": "Überwachte Modelle zur Eigenschaftsvorhersage, Feature Engineering, Modellvergleich, Fehleranalyse, Benchmarking gegen Referenzdaten, Entwurf synthetischer Datensätze."
+    },
+    {
+      "group": "LLM-Evaluation",
+      "items": "Bewertung von Argumentationsketten bei Aufgaben auf Forschungsniveau nach festen Kriterien, strukturierte schriftliche Gutachten, Aufgaben, die Verständnis von Mustererkennung trennen, Einarbeitung und Kalibrierung von Fachleuten."
+    },
+    {
+      "group": "HPC",
+      "items": "SLURM-Jobsteuerung auf zwei Universitätsclustern, automatische Eingabeerzeugung und Auswertung für Tausende von Rechnungen, gestufte Laufverzeichnisse mit Provenienz, Performance-Tuning (VI-HPS-Workshop), Monte-Carlo-Verfahren und statistische Auswertung."
+    },
+    {
+      "group": "Physik",
+      "items": "Dichtefunktionaltheorie (VASP, Quantum ESPRESSO, Wien2k, Wannier90), korrelierte Elektronensysteme, Magnetismus; XRD mit Rietveld-Verfeinerung, REM, EDX, UV-Vis, FTIR, Impedanzspektroskopie."
+    },
+    {
+      "group": "Forschungsdaten",
+      "items": "FAIR-Datenmanagement mit FAIRmat (NFDI), Aufbereitung von Metadaten, NOMAD-Uploads, reproduzierbare Workflows."
+    },
+    {
+      "group": "Cloud",
+      "items": "AWS (S3, CloudFront, Lambda, DynamoDB), Terraform, GitHub Actions. Diese Seite ist das Beispiel dazu."
+    }
+  ],
+  "talks": [
+    "Sitzungsleitung und Poster, DPG-Frühjahrstagung, Dresden (03/2026).",
+    "Eingeladener Vortrag, International Conference on Advanced Materials for Sustainable Energy and Environmental Infrastructure, IITRAM (11/2025).",
+    "Vortrag, National Conference on Energy Materials and Devices, IIT Jodhpur (12/2022).",
+    "Autumn School: Correlated Electrons (DMFT), Forschungszentrum Jülich (09/2025). Introduction to Julia for HPC, Universität zu Köln (07/2025). VI-HPS Tuning Workshop TW47, Universität Duisburg-Essen (06/2025). Classical and Quantum Machine Learning for Condensed Matter Physics, ICTP, Italien (06/2024).",
+    "Auszeichnungen: University Fellowship, Universität Duisburg-Essen (2024); erster Platz, Winter School on Electronic Structure and Molecular Dynamics Simulations, Kathmandu University (2022); Minaxi Lalit Science Award, Gujarat Science Academy (2015)."
+  ],
+  "languages": "Englisch (C2), Deutsch (B2), Hindi (C2), Gujarati (Muttersprache).",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/JeelSwami"
+    }
+  ],
+  "source_url": "https://github.com/JeelSwami/cloud-resume"
+}
