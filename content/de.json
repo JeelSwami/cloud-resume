@@ -176,6 +176,10 @@
   "languages": "Englisch (C2), Deutsch (B2), Hindi (C2), Gujarati (Muttersprache).",
   "links": [
     {
+      "label": "Profilseite",
+      "url": "https://jeelswami.github.io/"
+    },
+    {
       "label": "GitHub",
       "url": "https://github.com/JeelSwami"
     }
