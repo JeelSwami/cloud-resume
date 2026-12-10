@@ -67,6 +67,11 @@
   ],
   "projects": [
     {
+      "name": "funding-qa-de",
+      "url": "https://github.com/JeelSwami/funding-qa-de",
+      "text": "Answers German questions about 11 official DFG and ERC funding documents and cites the passages it used. On 50 test questions, vector search found the right passage in the top five for 42 of 45 answerable questions, and no answer contained a claim its cited source didn't support. The README states what this test can't show."
+    },
+    {
       "name": "nrw-physics-bibliometrics",
       "url": "https://github.com/JeelSwami/nrw-physics-bibliometrics",
       "text": "Covers 26,548 physics articles from thirteen institutions in North Rhine-Westphalia, built on OpenAlex. Their citation ranking depends on one methodological choice: whether papers from very large collaborations are counted."
@@ -74,7 +79,7 @@
     {
       "name": "battery-arbitrage-backtest",
       "url": "https://github.com/JeelSwami/battery-arbitrage-backtest",
-      "text": "What could a 1 MW / 2 MWh battery have earned on the German day-ahead market? A schedule copied from the previous day captured 66 % of the perfect-foresight optimum in 2019 and 84 % in 2025. Every result traces back to its source rows."
+      "text": "What could a 1 MW / 2 MWh battery have earned on the German day-ahead market? A schedule copied from the previous day captured 66 % of the perfect-foresight optimum in 2019 and 84 % in 2025. A price forecast tested walk-forward recovered 48 % to 65 % of the remaining gap in 2025. Every result traces back to its source rows."
     },
     {
       "name": "energiewende-decoded",

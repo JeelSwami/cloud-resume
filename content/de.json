@@ -67,6 +67,11 @@
   ],
   "projects": [
     {
+      "name": "funding-qa-de",
+      "url": "https://github.com/JeelSwami/funding-qa-de",
+      "text": "Beantwortet deutsche Fragen zu 11 offiziellen Förderdokumenten von DFG und ERC und belegt jede Antwort mit Textstellen. Bei 50 Testfragen fand die Vektorsuche für 42 von 45 beantwortbaren Fragen die richtige Stelle unter den ersten fünf Treffern, und keine Antwort enthielt eine Aussage, die ihre Quelle nicht stützt. Die README nennt die Grenzen dieser Messung."
+    },
+    {
       "name": "nrw-physics-bibliometrics",
       "url": "https://github.com/JeelSwami/nrw-physics-bibliometrics",
       "text": "Wertet 26.548 Physikartikel aus dreizehn Einrichtungen in Nordrhein-Westfalen aus, auf Basis von OpenAlex. Die Rangfolge nach Zitationen hängt an einer einzigen methodischen Entscheidung: ob Artikel sehr großer Kollaborationen mitgezählt werden."
@@ -74,7 +79,7 @@
     {
       "name": "battery-arbitrage-backtest",
       "url": "https://github.com/JeelSwami/battery-arbitrage-backtest",
-      "text": "Was hätte ein Batteriespeicher mit 1 MW / 2 MWh am deutschen Day-Ahead-Markt verdient? Ein vom Vortag übernommener Fahrplan erreichte 2019 66 % des Optimums bei perfekter Voraussicht, 2025 waren es 84 %. Jedes Ergebnis lässt sich bis zu den Quellzeilen zurückverfolgen."
+      "text": "Was hätte ein Batteriespeicher mit 1 MW / 2 MWh am deutschen Day-Ahead-Markt verdient? Ein vom Vortag übernommener Fahrplan erreichte 2019 66 % des Optimums bei perfekter Voraussicht, 2025 waren es 84 %. Eine Preisprognose im Walk-Forward-Test holte 2025 48 % bis 65 % der verbleibenden Lücke zurück. Jedes Ergebnis lässt sich bis zu den Quellzeilen zurückverfolgen."
     },
     {
       "name": "energiewende-decoded",
