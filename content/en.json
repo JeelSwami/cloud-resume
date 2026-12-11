@@ -1,9 +1,9 @@
 {
   "lang": "en",
   "name": "Dr. Jeel Swami",
-  "title": "Physicist (PhD) | LLM evaluation, scientific computing on HPC, empirical machine learning",
+  "title": "Physicist (PhD) | Cloud and AI, LLM evaluation, scientific computing on HPC",
   "location": "Duisburg, Germany",
-  "description": "Resume of Dr. Jeel Swami, condensed matter physicist: LLM evaluation, scientific computing on HPC and empirical machine learning.",
+  "description": "Resume of Dr. Jeel Swami, condensed matter physicist: cloud and AI, LLM evaluation and scientific computing on HPC.",
   "summary": "Condensed matter physicist (PhD 2024) moving into cloud and AI. Eight years of computational research: large first-principles simulation campaigns on SLURM clusters, workflow automation with full provenance in Python, laboratory validation of the predictions, and supervised models for materials property prediction. From June to November 2026 I led a pod of 25 scientists at Mercor who produced and reviewed research-level physics material for training and evaluating frontier language models, and I evaluated where those models' reasoning breaks. From January 2027 I'm in a full-time course in AWS cloud computing and AI at WBS Coding School. Three first-author papers and an invited conference talk.",
   "labels": {
     "profile": "Profile",
