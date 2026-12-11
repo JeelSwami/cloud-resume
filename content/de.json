@@ -118,6 +118,12 @@
   ],
   "education": [
     {
+      "degree": "IT-Fachkraft für AWS Cloud Computing & AI",
+      "org": "WBS Coding School, Deutschland",
+      "period": "01/2027 – 07/2027",
+      "text": "Sechsmonatige Weiterbildung ab dem 11. Januar 2027. Geplante Zertifizierungen: Linux Essentials (Linux Professional Institute), AWS Certified Cloud Practitioner (AWS re/Start) und das Abschlusszertifikat der Schule. Optional: PCEP (Certified Entry-Level Python Programmer) und AWS Certified AI Practitioner."
+    },
+    {
       "degree": "Promotion (PhD), Physik der kondensierten Materie und Materialphysik",
       "org": "IITRAM, Ahmedabad, Indien",
       "period": "2018 – 2024",
