@@ -92,6 +92,11 @@
       "text": "Traces EU research grants to organisations in North Rhine-Westphalia using the official CORDIS datasets."
     },
     {
+      "name": "wortschatz-trainer",
+      "url": "https://jeelswami.github.io/wortschatz-trainer/",
+      "text": "A free German vocabulary trainer that runs in the browser and works offline once installed. More than 1,000 cards from A1 to C2 with spaced repetition, plus 38 grammar topics and a 30-question placement test. Nouns are colour-coded by gender, and progress stays on the learner's device."
+    },
+    {
       "name": "Materials band gap prediction",
       "url": "https://github.com/JeelSwami/Materials-Band-Gap-Prediction-ML",
       "text": "Supervised pipeline on a synthetic, physically motivated dataset of 400 compounds: dataset generation, feature engineering, comparison of two model families and error analysis. The simpler model wins, and the write-up explains why."
@@ -121,7 +126,7 @@
       "degree": "IT-Fachkraft für AWS Cloud Computing & AI (IT specialist for AWS cloud computing and AI)",
       "org": "WBS Coding School, Germany",
       "period": "01/2027 – 07/2027",
-      "text": "Six-month course of 1,150 teaching units (UE), starting on 11 January 2027. Planned certifications: Linux Essentials (Linux Professional Institute), AWS Certified Cloud Practitioner (AWS re/Start) and the school's final certificate. Optional: PCEP (Certified Entry-Level Python Programmer) and AWS Certified AI Practitioner."
+      "text": "Full-time course of 1,150 teaching units (UE), taught live online in English. It covers Linux system administration, networking and security on AWS, cloud programming and software engineering in Python, data storage and SQL, and the architecture and operation of AWS solutions. Certifications within the course: Linux Essentials (Linux Professional Institute) and AWS Certified Cloud Practitioner. Optional: PCEP (Certified Entry-Level Python Programmer) and AWS Certified AI Practitioner."
     },
     {
       "degree": "PhD, Condensed Matter and Materials Physics",

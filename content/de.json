@@ -92,6 +92,11 @@
       "text": "Verfolgt EU-Forschungsförderung bis zu den Einrichtungen in Nordrhein-Westfalen, auf Grundlage der offiziellen CORDIS-Datensätze."
     },
     {
+      "name": "wortschatz-trainer",
+      "url": "https://jeelswami.github.io/wortschatz-trainer/",
+      "text": "Ein kostenloser Vokabeltrainer für Deutsch, der im Browser läuft und nach der Installation offline funktioniert. Über 1.000 Karten von A1 bis C2 mit verteilter Wiederholung, dazu 38 Grammatikthemen und ein Einstufungstest mit 30 Fragen. Substantive sind nach Genus farbig markiert, und der Lernstand bleibt auf dem eigenen Gerät."
+    },
+    {
       "name": "Vorhersage von Bandlücken",
       "url": "https://github.com/JeelSwami/Materials-Band-Gap-Prediction-ML",
       "text": "Überwachte Pipeline auf einem synthetischen, physikalisch motivierten Datensatz mit 400 Verbindungen: Datensatzerzeugung, Feature Engineering, Vergleich zweier Modellfamilien und Fehleranalyse. Das einfachere Modell gewinnt, und die Auswertung erklärt, warum."
@@ -121,7 +126,7 @@
       "degree": "IT-Fachkraft für AWS Cloud Computing & AI",
       "org": "WBS Coding School, Deutschland",
       "period": "01/2027 – 07/2027",
-      "text": "Sechsmonatige Weiterbildung mit 1.150 Unterrichtseinheiten (UE) ab dem 11. Januar 2027. Geplante Zertifizierungen: Linux Essentials (Linux Professional Institute), AWS Certified Cloud Practitioner (AWS re/Start) und das Abschlusszertifikat der Schule. Optional: PCEP (Certified Entry-Level Python Programmer) und AWS Certified AI Practitioner."
+      "text": "Vollzeit-Weiterbildung mit 1.150 Unterrichtseinheiten (UE), live online in englischer Sprache. Inhalte: Linux-Systemadministration, Netzwerk und Sicherheit auf AWS, Cloud-Programmierung und Software Engineering mit Python, Datenspeicherung und SQL sowie Architektur und Betrieb von AWS-Lösungen. Zertifizierungen im Kurs: Linux Essentials (Linux Professional Institute) und AWS Certified Cloud Practitioner. Optional: PCEP (Certified Entry-Level Python Programmer) und AWS Certified AI Practitioner."
     },
     {
       "degree": "Promotion (PhD), Physik der kondensierten Materie und Materialphysik",
